@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+# macOS system files
+.DS_Store
+
+# IDE/editor configs
+.vscode/
+.idea/
